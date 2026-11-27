@@ -8,6 +8,8 @@ A serialized Cashu token is not an ordinary transaction identifier: it can conta
 
 ## Try it
 
+[Open the browser demo](https://madpotato6666.github.io/nutshield/) or use the offline copy below.
+
 Download the repository ZIP, extract it, then open **index.html**. Click **Load synthetic demo**, then **Redact copy**. Review the result and copy or save it. All demo strings are deliberately non-spendable. Do not use real funds for testing.
 
 The page loads only local `core.js`, `app.js`, and `style.css`. Its Content Security Policy disables network connections. A browser extension can still observe pasted data; use an environment you trust. Closing or clearing the page removes the app's references, but this does not claim secure memory erasure or clipboard erasure.
